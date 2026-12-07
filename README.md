@@ -8,7 +8,7 @@ Este proyecto presenta una solución de análisis de datos desarrollada en Micro
 
 Puedes interactuar con el Dashboard en tiempo real, con filtros dinámicos y sin necesidad de descargar el archivo, ingresando al siguiente enlace optimizado para navegadores:
 
-👉 [**Abrir Dashboard Interactivo en Excel para la Web**]([https://excel.cloud.microsoft/open/onedrive/?docId=FE99D4263DF41BBC%21s33923ccc57984506b23773d5b17383f3&driveId=fe99d4263df41bbc](https://1drv.ms/x/c/fe99d4263df41bbc/IQDMPJIzmFcGRbI3c9Wxc4PzAetH9MTCAIKzCf8cNUu9CXk?e=Xhz2mL))
+👉 [**Abrir Dashboard Interactivo en Excel para la Web**]([[https://excel.cloud.microsoft/open/onedrive/?docId=FE99D4263DF41BBC%21s33923ccc57984506b23773d5b17383f3&driveId=fe99d4263df41bbc](https://1drv.ms/x/c/fe99d4263df41bbc/IQDMPJIzmFcGRbI3c9Wxc4PzAetH9MTCAIKzCf8cNUu9CXk?e=Xhz2mL)]
 
 ---
 
